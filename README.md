@@ -4,11 +4,9 @@ Playlist of Emmie's favorite IPTV streams
 #### GitHUB Pages page
    - https://dos3anjos.github.io/emmie-iptv/emmie-pt.m3u8
 
-To fix "content-type: application/vnd.apple.mpegurl"
+VNC does not like empty lines nor "content-type: application/vnd.apple.mpegurl"
+   - https://dos3anjos.github.io/emmie-iptv/emmie-pt.m3u8 (broken)
 
-use:
-   - https://dos3anjos.github.io/emmie-iptv/emmie-pt.txt
-
-or:
-   - https://raw.githubusercontent.com/dos3anjos/emmie-iptv/main/emmie-pt.m3u8
+To fix it rename the playlist using .txt and "raw" URL:
+   - https://raw.githubusercontent.com/dos3anjos/emmie-iptv/main/emmie-pt.txt (works)
 
